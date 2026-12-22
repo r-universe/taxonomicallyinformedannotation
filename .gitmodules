@@ -2,6 +2,10 @@
 	path = .registry
 	url = https://github.com/taxonomicallyinformedannotation/taxonomicallyinformedannotation.r-universe.dev
 	branch = HEAD
+[submodule "mztabm"]
+	path = mztabm
+	url = https://github.com/zamboni-lab/mztab-m-rs
+	subdir = bindings/r
 [submodule "tima"]
 	path = tima
 	url = https://github.com/taxonomicallyinformedannotation/tima
